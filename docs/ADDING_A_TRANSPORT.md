@@ -45,3 +45,15 @@ checks. Copy that file to begin.
 | CAN | none chosen; CAN XL or multi-frame | open for discussion |
 | Bluetooth LE | HID over GATT | adopted, for when a device goes wireless |
 | USB itself | USB HID | adopted. CircuitPython's `usb_hid` and `usb` could be wrapped the same way |
+
+## Security
+
+**This library has none: no pairing, passwords or encryption.** For wires inside or beside a
+device (I2C, SPI, serial) it needs none. The proposed
+[security standard](https://github.com/mkadie/Standards-For-Assistive-Devices/blob/main/standards/SECURITY.md) puts that duty elsewhere:
+
+* **A radio or network transport must pair and encrypt**, using an established library such as
+  TLS. Until it does, it should refuse any address outside its own computer.
+* **Never carry a password over I2C or an unencrypted radio.**
+* **Losing the link must be noticed** (`DeviceLost`), so that the host lets go of held keys and
+  a machine that moves can stop.

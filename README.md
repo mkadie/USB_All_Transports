@@ -14,7 +14,12 @@ This is the companion code to the
 whose rule is that every interface carries the same HID descriptor and the same report
 bytes ([HID-BASIS.md](https://github.com/mkadie/Standards-For-Assistive-Devices/blob/main/standards/HID-BASIS.md)).
 
-## Status: 0.1.0, not yet run on real hardware
+## Status: alpha
+
+> **This is the alpha version of the first transport layer (I2C). It is untested on real
+> hardware. Hardware testing will happen in early January 2027.** Expect changes.
+
+Version 0.1.0:
 
 | | tested how |
 |---|---|

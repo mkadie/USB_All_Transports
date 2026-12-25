@@ -1,5 +1,8 @@
 # User guide
 
+> **Alpha version of the first transport layer (I2C), untested on real hardware. Hardware
+> testing will happen in early January 2027.**
+
 * **Device**: the thing a person operates, such as a Sip-N-Puff.
 * **Host**: the thing being controlled, such as a Fruit Jam.
 * **Port**: the connection point, which tells the library which pins or bus to use.

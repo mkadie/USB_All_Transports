@@ -1,6 +1,7 @@
 # HID over I2C in portable Python: design and analysis
 
-*Working paper for version 0.1.0, 2026-12-25. Numbers in brackets refer to
+*Working paper for version 0.1.0, 2026-12-25: the alpha version of the first transport
+layer, untested on real hardware. Hardware testing will happen in early January 2027. Numbers in brackets refer to
 [REFERENCES.md](REFERENCES.md). No result here comes from physical hardware; each is marked
 calculated or simulated.*
 

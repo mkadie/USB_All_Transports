@@ -3,6 +3,12 @@
 What was decided, when and why. Newest first. *Author* is Michael "T-Rex" Kadie; the rest
 was chosen while drafting with Claude (Anthropic) and is open to the author's review.
 
+## 2026-12-25: made public as an alpha
+
+The author decided to publish, with a note that this is the alpha version of the first
+transport layer, untested on real hardware, and that hardware testing will happen in early
+January 2027.
+
 ## 2026-12-25: version 0.1.0
 
 **The request (author).** A Python library for full Python, MicroPython and CircuitPython

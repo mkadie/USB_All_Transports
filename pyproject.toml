@@ -7,7 +7,7 @@ name = "usb-all-transports"
 version = "0.1.0"
 description = "USB HID over other transports, I2C first, for Python, MicroPython and CircuitPython"
 readme = "README.md"
-requires-python = ">=3.9"
+requires-python = ">=3.12"
 license = "MPL-2.0"
 authors = [{ name = "Michael \"T-Rex\" Kadie" }]
 

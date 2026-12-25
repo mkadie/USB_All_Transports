@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "usb-all-transports"
+version = "0.1.0"
+description = "USB HID over other transports, I2C first, for Python, MicroPython and CircuitPython"
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MPL-2.0"
+authors = [{ name = "Michael \"T-Rex\" Kadie" }]
+
+[project.urls]
+Repository = "https://github.com/mkadie/USB_All_Transports"
+Standards = "https://github.com/mkadie/Standards-For-Assistive-Devices"
+
+[tool.setuptools]
+packages = ["usb_all_transports"]

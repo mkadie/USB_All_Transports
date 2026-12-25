@@ -3,6 +3,11 @@
 What was decided, when and why. Newest first. *Author* is Michael "T-Rex" Kadie; the rest
 was chosen while drafting with Claude (Anthropic) and is open to the author's review.
 
+## 2026-12-25: security
+
+The author asked for security options through the whole chain of standards. The rules are in
+the standards; here, ADDING_A_TRANSPORT.md now says what a radio or network transport owes.
+
 ## 2026-12-25: made public as an alpha
 
 The author decided to publish, with a note that this is the alpha version of the first

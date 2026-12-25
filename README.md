@@ -31,6 +31,9 @@ Version 0.1.0:
 **What it carries.** HID only: input, output and feature reports. It is not general USB:
 no drives, audio or serial ports.
 
+**No security of its own.** Fine for wires; a radio or network transport must add pairing and
+encryption ([what is needed](docs/ADDING_A_TRANSPORT.md#security)).
+
 **Not for safety-critical control**
 ([HID-BASIS.md, rule 11](https://github.com/mkadie/Standards-For-Assistive-Devices/blob/main/standards/HID-BASIS.md#1-rules)).
 
